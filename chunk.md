@@ -34,4 +34,4 @@ chunk(items,2) // => [[1,2],[3,4],[5]]
 
 #### Defined in
 
-[chunk.ts:11](https://github.com/barelyhuman/useless/blob/af0a756/src/chunk.ts#L11)
+[chunk.ts:11](https://github.com/barelyhuman/useless/blob/941e4bd/src/chunk.ts#L11)

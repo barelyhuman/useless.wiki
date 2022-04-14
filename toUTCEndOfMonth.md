@@ -24,4 +24,4 @@
 
 #### Defined in
 
-[toUTCEndOfMonth.ts:3](https://github.com/barelyhuman/useless/blob/af0a756/src/toUTCEndOfMonth.ts#L3)
+[toUTCEndOfMonth.ts:3](https://github.com/barelyhuman/useless/blob/941e4bd/src/toUTCEndOfMonth.ts#L3)

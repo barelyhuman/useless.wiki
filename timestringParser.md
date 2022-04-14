@@ -25,4 +25,4 @@
 
 #### Defined in
 
-[timestringParser.ts:3](https://github.com/barelyhuman/useless/blob/af0a756/src/timestringParser.ts#L3)
+[timestringParser.ts:3](https://github.com/barelyhuman/useless/blob/941e4bd/src/timestringParser.ts#L3)
