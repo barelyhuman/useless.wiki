@@ -12,6 +12,22 @@
 
 ▸ **default**(...`args`): `Promise`<`any`\>
 
+#### Example
+```js
+import asyncPipe from "@barelyhuman/useless/asyncPipe";
+
+const profileDetails = await asyncPipe(
+ async function getProfile(){
+   return await getProfileFromAPI(id)
+ },
+ async function combineName(){
+   // combine 2 fields where one can be null
+   data.fullName = [data.firstName,data.lastName].filter(x=>x).join(" ");
+   return data
+ }
+)
+```
+
 #### Parameters
 
 | Name | Type |
@@ -24,4 +40,4 @@
 
 #### Defined in
 
-[asyncPipe.ts:3](https://github.com/barelyhuman/useless/blob/b913fc1/src/asyncPipe.ts#L3)
+[asyncPipe.ts:20](https://github.com/barelyhuman/useless/blob/b913fc1/src/asyncPipe.ts#L20)
