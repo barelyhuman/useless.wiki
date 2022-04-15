@@ -12,6 +12,18 @@
 
 ▸ **default**(`date`): `Date`
 
+Get the end of month on UTC
+
+**NOTE: Depends on `date-fns`, you'll need to install date-fns**
+
+#### Example
+
+```js
+import toUTCEndOfMonth from "@barelyhuman/useless/toUTCEndOfMonth"
+
+toUTCEndOfMonth(new Date(new Date(2022,3,15).setHours(15,0))) //=> 2022-04-30T23:59:59.999Z
+```
+
 #### Parameters
 
 | Name | Type |
@@ -24,4 +36,4 @@
 
 #### Defined in
 
-[toUTCEndOfMonth.ts:3](https://github.com/barelyhuman/useless/blob/941e4bd/src/toUTCEndOfMonth.ts#L3)
+[toUTCEndOfMonth.ts:17](https://github.com/barelyhuman/useless/blob/8a20a5f/src/toUTCEndOfMonth.ts#L17)

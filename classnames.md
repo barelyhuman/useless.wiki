@@ -25,7 +25,7 @@ to a single classlist string
 
 | Name | Type |
 | :------ | :------ |
-| `...args` | (`string` \| `object`)[] |
+| `...args` | (`string` \| `boolean` \| `object`)[] |
 
 #### Returns
 
@@ -33,4 +33,4 @@ to a single classlist string
 
 #### Defined in
 
-[classnames.ts:11](https://github.com/barelyhuman/useless/blob/941e4bd/src/classnames.ts#L11)
+[classnames.ts:11](https://github.com/barelyhuman/useless/blob/8a20a5f/src/classnames.ts#L11)
