@@ -40,4 +40,4 @@ const profileDetails = await asyncPipe(
 
 #### Defined in
 
-[asyncPipe.ts:20](https://github.com/barelyhuman/useless/blob/8a20a5f/src/asyncPipe.ts#L20)
+[asyncPipe.ts:20](https://github.com/barelyhuman/useless/blob/997ddd1/src/asyncPipe.ts#L20)

@@ -36,4 +36,4 @@ toUTCEndOfMonth(new Date(new Date(2022,3,15).setHours(15,0))) //=> 2022-04-30T23
 
 #### Defined in
 
-[toUTCEndOfMonth.ts:17](https://github.com/barelyhuman/useless/blob/8a20a5f/src/toUTCEndOfMonth.ts#L17)
+[toUTCEndOfMonth.ts:17](https://github.com/barelyhuman/useless/blob/997ddd1/src/toUTCEndOfMonth.ts#L17)

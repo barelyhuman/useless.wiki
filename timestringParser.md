@@ -53,4 +53,4 @@ timestringParser('00:50:00+05:30',{
 
 #### Defined in
 
-[timestringParser.ts:34](https://github.com/barelyhuman/useless/blob/8a20a5f/src/timestringParser.ts#L34)
+[timestringParser.ts:34](https://github.com/barelyhuman/useless/blob/997ddd1/src/timestringParser.ts#L34)

@@ -24,4 +24,4 @@
 
 #### Defined in
 
-[toTitle.ts:16](https://github.com/barelyhuman/useless/blob/8a20a5f/src/toTitle.ts#L16)
+[toTitle.ts:16](https://github.com/barelyhuman/useless/blob/997ddd1/src/toTitle.ts#L16)
