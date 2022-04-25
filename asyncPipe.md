@@ -1,10 +1,48 @@
 # Module: asyncPipe
 
+`asyncPipe` is a pipe styled utility but with a slight difference from
+the pipe functions you have in functional languages
+
+The source of the pipe is always a promise and the data is then passed
+like you were writing a promise chain, just that it's easier to compose
+functions like this.
+
+Your next function always gets data from the previous one so make sure you write
+the helper functions with that in mind
+
 ## Table of contents
+
+### Type aliases
+
+- [Operation](../wiki/asyncPipe#operation-1)
 
 ### Functions
 
 - [default](../wiki/asyncPipe#default-1)
+
+## Type aliases
+
+### Operation
+
+Ƭ **Operation**: (`data?`: `any`) => `Promise`<`any`\>
+
+#### Type declaration
+
+▸ (`data?`): `Promise`<`any`\>
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data?` | `any` |
+
+##### Returns
+
+`Promise`<`any`\>
+
+#### Defined in
+
+[asyncPipe.ts:15](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncPipe.ts#L15)
 
 ## Functions
 
@@ -20,7 +58,7 @@ const profileDetails = await asyncPipe(
  async function getProfile(){
    return await getProfileFromAPI(id)
  },
- async function combineName(){
+ async function combineName(data){
    // combine 2 fields where one can be null
    data.fullName = [data.firstName,data.lastName].filter(x=>x).join(" ");
    return data
@@ -32,7 +70,7 @@ const profileDetails = await asyncPipe(
 
 | Name | Type |
 | :------ | :------ |
-| `...args` | `Operation`[] |
+| `...args` | [`Operation`](../wiki/asyncPipe#operation-1)[] |
 
 #### Returns
 
@@ -40,4 +78,4 @@ const profileDetails = await asyncPipe(
 
 #### Defined in
 
-[asyncPipe.ts:20](https://github.com/barelyhuman/useless/blob/997ddd1/src/asyncPipe.ts#L20)
+[asyncPipe.ts:34](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncPipe.ts#L34)

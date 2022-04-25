@@ -1,20 +1,48 @@
 # Module: guardPipe
 
+**Note:** Unlike other utils, this util exports 2 functions, read each example to understand
+the usage.
+
 ## Table of contents
+
+### Type aliases
+
+- [Operation](../wiki/guardPipe#operation-1)
 
 ### Functions
 
 - [guardPipe](../wiki/guardPipe#guardpipe-1)
 - [guardPipeLoose](../wiki/guardPipe#guardpipeloose-1)
 
+## Type aliases
+
+### Operation
+
+Ƭ **Operation**: (`data?`: `any`) => `Promise`<`boolean`\>
+
+#### Type declaration
+
+▸ (`data?`): `Promise`<`boolean`\>
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `data?` | `any` |
+
+##### Returns
+
+`Promise`<`boolean`\>
+
+#### Defined in
+
+[guardPipe.ts:7](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L7)
+
 ## Functions
 
 ### guardPipe
 
 ▸ **guardPipe**(...`args`): `Promise`<`Record`<`string`, `boolean`\>\>
-
-**Note:** Unlike other utils, this util exports 2 functions, read each example to understand
-the usage.
 
 Simple pipe styled utility tailored to write structured guards.
 
@@ -65,7 +93,7 @@ async function guards() {
 
 | Name | Type |
 | :------ | :------ |
-| `...args` | `Operation`[] |
+| `...args` | [`Operation`](../wiki/guardPipe#operation-1)[] |
 
 #### Returns
 
@@ -73,16 +101,13 @@ async function guards() {
 
 #### Defined in
 
-[guardPipe.ts:85](https://github.com/barelyhuman/useless/blob/997ddd1/src/guardPipe.ts#L85)
+[guardPipe.ts:89](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L89)
 
 ___
 
 ### guardPipeLoose
 
 ▸ **guardPipeLoose**(...`args`): `Promise`<`Record`<`string`, `boolean`\>\>
-
-*Note:** Unlike other utils, this util exports 2 functions, read each example to understand
-the usage.
 
 Simple pipe styled utility tailored to write structured guards.
 
@@ -127,7 +152,7 @@ async function guards() {
 
 | Name | Type |
 | :------ | :------ |
-| `...args` | `Operation`[] |
+| `...args` | [`Operation`](../wiki/guardPipe#operation-1)[] |
 
 #### Returns
 
@@ -135,4 +160,4 @@ async function guards() {
 
 #### Defined in
 
-[guardPipe.ts:133](https://github.com/barelyhuman/useless/blob/997ddd1/src/guardPipe.ts#L133)
+[guardPipe.ts:134](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L134)

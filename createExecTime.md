@@ -2,6 +2,10 @@
 
 ## Table of contents
 
+### Interfaces
+
+- [Options](../wiki/createExecTime.Options)
+
 ### Functions
 
 - [default](../wiki/createExecTime#default-1)
@@ -16,7 +20,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `options` | `Options` |
+| `options` | [`Options`](../wiki/createExecTime.Options) |
 
 #### Returns
 
@@ -32,4 +36,4 @@
 
 #### Defined in
 
-[createExecTime.ts:7](https://github.com/barelyhuman/useless/blob/997ddd1/src/createExecTime.ts#L7)
+[createExecTime.ts:7](https://github.com/barelyhuman/useless/blob/0c7a096/src/createExecTime.ts#L7)
