@@ -31,4 +31,4 @@ with and without the links, this can then be used to construct custom rendered e
 
 #### Defined in
 
-[findLinks.ts:20](https://github.com/barelyhuman/useless/blob/0c7a096/src/findLinks.ts#L20)
+[findLinks.ts:20](https://github.com/barelyhuman/useless/blob/3e4165e/src/findLinks.ts#L20)

@@ -24,7 +24,7 @@ import asyncSerial from "@barelyhuman/useless/asyncSerial"
 const batchToProcess = [{userId:1},{userId:2},{userId:3}]
 
 function fetchUsersData(){
- const userData = await conch(batchToProcess,async (item)=> {
+ const userData = await asyncSerial(batchToProcess,async (item)=> {
 		return await fetchUserById(item.userId)
 	} ,{limit:2})
 
@@ -77,7 +77,7 @@ function fetchUsersData(){
 
 #### Defined in
 
-[asyncSerial.ts:37](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncSerial.ts#L37)
+[asyncSerial.ts:37](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncSerial.ts#L37)
 
 ## Functions
 
@@ -105,4 +105,4 @@ function fetchUsersData(){
 
 #### Defined in
 
-[asyncSerial.ts:47](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncSerial.ts#L47)
+[asyncSerial.ts:47](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncSerial.ts#L47)

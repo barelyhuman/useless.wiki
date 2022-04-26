@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[timestringParser.ts:5](https://github.com/barelyhuman/useless/blob/0c7a096/src/timestringParser.ts#L5)
+[timestringParser.ts:5](https://github.com/barelyhuman/useless/blob/3e4165e/src/timestringParser.ts#L5)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[timestringParser.ts:4](https://github.com/barelyhuman/useless/blob/0c7a096/src/timestringParser.ts#L4)
+[timestringParser.ts:4](https://github.com/barelyhuman/useless/blob/3e4165e/src/timestringParser.ts#L4)

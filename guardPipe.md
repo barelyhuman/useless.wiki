@@ -36,7 +36,7 @@ the usage.
 
 #### Defined in
 
-[guardPipe.ts:7](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L7)
+[guardPipe.ts:7](https://github.com/barelyhuman/useless/blob/3e4165e/src/guardPipe.ts#L7)
 
 ## Functions
 
@@ -101,7 +101,7 @@ async function guards() {
 
 #### Defined in
 
-[guardPipe.ts:89](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L89)
+[guardPipe.ts:89](https://github.com/barelyhuman/useless/blob/3e4165e/src/guardPipe.ts#L89)
 
 ___
 
@@ -160,4 +160,4 @@ async function guards() {
 
 #### Defined in
 
-[guardPipe.ts:134](https://github.com/barelyhuman/useless/blob/0c7a096/src/guardPipe.ts#L134)
+[guardPipe.ts:134](https://github.com/barelyhuman/useless/blob/3e4165e/src/guardPipe.ts#L134)

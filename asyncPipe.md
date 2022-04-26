@@ -42,7 +42,7 @@ the helper functions with that in mind
 
 #### Defined in
 
-[asyncPipe.ts:15](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncPipe.ts#L15)
+[asyncPipe.ts:15](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncPipe.ts#L15)
 
 ## Functions
 
@@ -78,4 +78,4 @@ const profileDetails = await asyncPipe(
 
 #### Defined in
 
-[asyncPipe.ts:34](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncPipe.ts#L34)
+[asyncPipe.ts:34](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncPipe.ts#L34)

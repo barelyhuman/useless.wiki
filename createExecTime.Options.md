@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[createExecTime.ts:2](https://github.com/barelyhuman/useless/blob/0c7a096/src/createExecTime.ts#L2)
+[createExecTime.ts:2](https://github.com/barelyhuman/useless/blob/3e4165e/src/createExecTime.ts#L2)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[createExecTime.ts:3](https://github.com/barelyhuman/useless/blob/0c7a096/src/createExecTime.ts#L3)
+[createExecTime.ts:3](https://github.com/barelyhuman/useless/blob/3e4165e/src/createExecTime.ts#L3)
 
 ## Methods
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[createExecTime.ts:4](https://github.com/barelyhuman/useless/blob/0c7a096/src/createExecTime.ts#L4)
+[createExecTime.ts:4](https://github.com/barelyhuman/useless/blob/3e4165e/src/createExecTime.ts#L4)

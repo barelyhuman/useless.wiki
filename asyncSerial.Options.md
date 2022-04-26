@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[asyncSerial.ts:44](https://github.com/barelyhuman/useless/blob/0c7a096/src/asyncSerial.ts#L44)
+[asyncSerial.ts:44](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncSerial.ts#L44)
