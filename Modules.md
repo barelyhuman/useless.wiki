@@ -4,6 +4,7 @@
 
 ### Modules
 
+- [UTCTimestampToDate](../wiki/UTCTimestampToDate)
 - [asyncPipe](../wiki/asyncPipe)
 - [asyncSerial](../wiki/asyncSerial)
 - [chunk](../wiki/chunk)
