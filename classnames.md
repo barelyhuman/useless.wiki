@@ -33,4 +33,4 @@ to a single classlist string
 
 #### Defined in
 
-[classnames.ts:11](https://github.com/barelyhuman/useless/blob/3e4165e/src/classnames.ts#L11)
+[classnames.ts:11](https://github.com/barelyhuman/useless/blob/5da4bad/src/classnames.ts#L11)

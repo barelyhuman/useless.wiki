@@ -36,4 +36,4 @@
 
 #### Defined in
 
-[createExecTime.ts:7](https://github.com/barelyhuman/useless/blob/3e4165e/src/createExecTime.ts#L7)
+[createExecTime.ts:7](https://github.com/barelyhuman/useless/blob/5da4bad/src/createExecTime.ts#L7)

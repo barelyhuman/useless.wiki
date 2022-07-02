@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[findLinks.ts:10](https://github.com/barelyhuman/useless/blob/3e4165e/src/findLinks.ts#L10)
+[findLinks.ts:10](https://github.com/barelyhuman/useless/blob/5da4bad/src/findLinks.ts#L10)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[findLinks.ts:11](https://github.com/barelyhuman/useless/blob/3e4165e/src/findLinks.ts#L11)
+[findLinks.ts:11](https://github.com/barelyhuman/useless/blob/5da4bad/src/findLinks.ts#L11)

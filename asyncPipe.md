@@ -24,31 +24,31 @@ the helper functions with that in mind
 
 ### Operation
 
-Ƭ **Operation**: (`data?`: `any`) => `Promise`<`any`\>
+Ƭ **Operation**: (`data?`: `unknown`) => `Promise`<`unknown`\>
 
 #### Type declaration
 
-▸ (`data?`): `Promise`<`any`\>
+▸ (`data?`): `Promise`<`unknown`\>
 
 ##### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `data?` | `any` |
+| `data?` | `unknown` |
 
 ##### Returns
 
-`Promise`<`any`\>
+`Promise`<`unknown`\>
 
 #### Defined in
 
-[asyncPipe.ts:15](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncPipe.ts#L15)
+[asyncPipe.ts:15](https://github.com/barelyhuman/useless/blob/5da4bad/src/asyncPipe.ts#L15)
 
 ## Functions
 
 ### default
 
-▸ **default**(...`args`): `Promise`<`any`\>
+▸ **default**(...`args`): `Promise`<`unknown`\>
 
 #### Example
 ```js
@@ -74,8 +74,8 @@ const profileDetails = await asyncPipe(
 
 #### Returns
 
-`Promise`<`any`\>
+`Promise`<`unknown`\>
 
 #### Defined in
 
-[asyncPipe.ts:34](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncPipe.ts#L34)
+[asyncPipe.ts:34](https://github.com/barelyhuman/useless/blob/5da4bad/src/asyncPipe.ts#L34)

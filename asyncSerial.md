@@ -77,32 +77,32 @@ function fetchUsersData(){
 
 #### Defined in
 
-[asyncSerial.ts:37](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncSerial.ts#L37)
+[asyncSerial.ts:37](https://github.com/barelyhuman/useless/blob/5da4bad/src/asyncSerial.ts#L37)
 
 ## Functions
 
 ### default
 
-▸ **default**<`T`\>(`iterable`, `mapFunc`, `options?`): `Promise`<`unknown`\>
+▸ **default**<`T`\>(`iterable`, `mapFunc`, `options?`): `Promise`<`any`[]\>
 
 #### Type parameters
 
-| Name | Type |
-| :------ | :------ |
-| `T` | extends `unknown` |
+| Name |
+| :------ |
+| `T` |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `iterable` | `Iterable`<`T`\> |
+| `iterable` | `T`[] |
 | `mapFunc` | [`MapFunction`](../wiki/asyncSerial#mapfunction-1)<`T`\> |
 | `options` | [`Options`](../wiki/asyncSerial.Options) |
 
 #### Returns
 
-`Promise`<`unknown`\>
+`Promise`<`any`[]\>
 
 #### Defined in
 
-[asyncSerial.ts:47](https://github.com/barelyhuman/useless/blob/3e4165e/src/asyncSerial.ts#L47)
+[asyncSerial.ts:47](https://github.com/barelyhuman/useless/blob/5da4bad/src/asyncSerial.ts#L47)
